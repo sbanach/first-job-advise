@@ -5,6 +5,8 @@ Zbiór rad o tym, jak się wdrożyć, budować zaufanie i relacje, rozmawiać
 o pieniądzach i świadomie planować dalsze kroki. Każda rada ma krótkie
 uzasadnienie i przykład z codziennej pracy.
 
+Doświadczenia i porady są moje, do redakcji i utrzymywania spójności tekstu wykorzystałem Claude Opus 5.5
+
 
 
 ## Spis treści
