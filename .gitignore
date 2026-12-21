@@ -3,3 +3,9 @@
 
 # Obsidian: układ okien zmienia się przy każdym otwarciu
 .obsidian/workspace.json
+
+# Zasady pracy dla Claude Code (lokalne)
+CLAUDE.md
+
+# Ustawienia Obsidiana
+.obsidian/
