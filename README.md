@@ -57,6 +57,17 @@ zwykłe cytaty.
 - [ ] Wersja polska: rozdziały 3 do 7
 - [ ] Wersja angielska w `guide/en`
 
+## Licencja
+
+Autor: [sbanach](https://github.com/sbanach)
+
+Ten poradnik jest udostępniony na licencji
+[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.pl).
+Możesz go kopiować, udostępniać i przerabiać w dowolnym celu, także
+komercyjnym, pod warunkiem podania autora, linku do licencji
+i informacji, czy wprowadzono zmiany. Pełny tekst licencji jest
+w pliku [LICENSE](LICENSE).
+
 ---
 
 ## English
@@ -67,3 +78,6 @@ building relationships, talking about pay and planning the next career
 steps. The Polish version lives in `guide/pl` (chapters 1 and 2 are
 ready, chapters 3 to 7 are in progress). The English version in
 `guide/en` has not been started yet.
+
+Licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+See [LICENSE](LICENSE).
