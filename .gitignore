@@ -1,0 +1,5 @@
+# macOS
+.DS_Store
+
+# Obsidian: układ okien zmienia się przy każdym otwarciu
+.obsidian/workspace.json
