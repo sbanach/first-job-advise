@@ -5,11 +5,23 @@ Zbiór rad o tym, jak się wdrożyć, budować zaufanie i relacje, rozmawiać
 o pieniądzach i świadomie planować dalsze kroki. Każda rada ma krótkie
 uzasadnienie i przykład z codziennej pracy.
 
+Poradnik jest pisany w formie neutralnej, tak żeby zwracał się do każdej
+osoby czytającej.
+
 ## Spis treści
 
-1. **Zadbaj o siebie**: równowaga między pracą a życiem, poduszka finansowa.
-2. **Ucz się szybciej niż inni**: notatki i własna baza wiedzy, uczenie się
-   od najlepszych, feedback, wybór ludzi, przy których możesz rosnąć.
+Pełny spis z linkami do poszczególnych sekcji: [guide/pl/advice-index.md](guide/pl/advice-index.md).
+
+### Gotowe rozdziały
+
+1. [**Zadbaj o siebie**](guide/pl/take-care-of-yourself.md): równowaga
+   między pracą a życiem, poduszka finansowa i sposoby odkładania pieniędzy.
+2. [**Ucz się szybciej niż inni**](guide/pl/learn-faster-than-others.md):
+   notatki i własna baza wiedzy, uczenie się od najlepszych, feedback,
+   wybór ludzi, przy których możesz rosnąć.
+
+### W przygotowaniu
+
 3. **Bądź osobą odpowiedzialną**: punktualność, przyznawanie się do błędów,
    wczesne sygnalizowanie trudności, przychodzenie z rozwiązaniami,
    regularne informowanie o postępach.
@@ -21,32 +33,37 @@ uzasadnienie i przykład z codziennej pracy.
    przygotowanie przez cały rok, pytanie o konkretne warunki podwyżki,
    raporty płacowe, doświadczenie a stawka.
 7. **Planuj kolejne kroki kariery**: co robić w słabej firmie, śledzenie
-   ogłoszeń własnego pracodawcy.
+   ogłoszeń własnego pracodawcy, świadomość, że firma to biznes i nikt
+   nie jest niezastąpiony.
 
 ## Struktura repozytorium
 
 | Katalog | Zawartość |
 |---|---|
-| `source-read-only/` | Pierwotna wersja poradnika i surowe notatki. Materiał źródłowy, nie jest edytowany. |
-| `guide/pl/` | Wersja polska poradnika (w przygotowaniu). |
-| `guide/en/` | Wersja angielska poradnika (w przygotowaniu). |
+| `guide/pl/` | Wersja polska: spis treści (`advice-index.md`) i gotowe rozdziały. |
+| `guide/en/` | Wersja angielska (jeszcze pusta). |
 
-Pliki są w formacie Markdown, a linki między nimi działają w Obsidianie
-(`[[nazwa-pliku|Tytuł]]`). Najwygodniej otworzyć repozytorium jako vault
-Obsidiana.
+Pliki są w formacie Markdown. Linki między nimi to standardowe linki
+Markdown z kotwicami w stylu GitHuba, więc działają przy czytaniu
+na GitHubie.
+
+Przykłady są oznaczone ramkami Obsidiana (`> [!example] Przykład`).
+W Obsidianie wyświetlają się jako wyróżnione bloki, na GitHubie jako
+zwykłe cytaty.
 
 ## Status
 
-- [x] Surowe notatki i pierwsza wersja 7 rozdziałów
-- [ ] Wersja polska w `guide/pl`
+- [x] Wersja polska: rozdziały 1 i 2 oraz spis treści
+- [ ] Wersja polska: rozdziały 3 do 7
 - [ ] Wersja angielska w `guide/en`
 
 ---
 
 ## English
 
-A practical guide for people starting their first job: building trust,
-communicating clearly, growing fast, talking about pay and planning the
-next career steps. The Polish version lives in `guide/pl`, the English
-version in `guide/en` (both in progress). The original draft is kept
-unchanged in `source-read-only/`.
+A practical guide for people starting their first job: taking care of
+yourself, learning fast, being accountable, communicating clearly,
+building relationships, talking about pay and planning the next career
+steps. The Polish version lives in `guide/pl` (chapters 1 and 2 are
+ready, chapters 3 to 7 are in progress). The English version in
+`guide/en` has not been started yet.
