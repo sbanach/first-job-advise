@@ -1,12 +1,11 @@
 # Pierwsza praca. Poradnik na start
 
-Praktyczny poradnik dla osób, które właśnie zdobyły swoją pierwszą pracę.
+Praktyczny poradnik na bazie moich doświadczeń dla osób, które właśnie zdobyły swoją pierwszą pracę.
 Zbiór rad o tym, jak się wdrożyć, budować zaufanie i relacje, rozmawiać
 o pieniądzach i świadomie planować dalsze kroki. Każda rada ma krótkie
 uzasadnienie i przykład z codziennej pracy.
 
-Poradnik jest pisany w formie neutralnej, tak żeby zwracał się do każdej
-osoby czytającej.
+
 
 ## Spis treści
 
