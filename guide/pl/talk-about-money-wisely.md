@@ -1,5 +1,20 @@
 # Rozmawiaj o pieniądzach świadomie
 
+## Na początku kariery inwestuj w doświadczenie, ale nie pozwalaj się wykorzystywać
+
+Na starcie pracy często cenniejsze od maksymalnej stawki jest to, czego możesz się nauczyć. Dobre projekty, odpowiedzialność, kontakt z mądrzejszymi od siebie ludźmi i realne zadania rozwijają szybciej niż kilka dodatkowych procent wynagrodzenia. Pierwsze lata to w dużej mierze czas budowania fundamentów.
+
+Warto więc czasem wybrać miejsce, które daje większe możliwości nauki, nawet jeśli płaci trochę mniej. Kompetencje zdobyte na początku kariery procentują przez wiele lat i często pozwalają później zarabiać znacznie więcej.
+
+To jednak nie oznacza zgody na wykorzystywanie. Niskie wynagrodzenie, brak umowy, niekończące się nadgodziny, obietnice bez pokrycia czy brak jakiejkolwiek ścieżki rozwoju to nie jest „inwestycja w doświadczenie”, tylko sygnał ostrzegawczy.
+
+> [!example] Przykład
+> Jeśli pracujesz przy ambitnym projekcie, masz mentora, uczysz się nowych narzędzi i wiesz, że po roku będziesz mieć konkretną specjalizację, to mądre budowanie kapitału zawodowego.
+>
+> Jeśli natomiast przez wiele miesięcy wykonujesz najprostsze zadania, nie dostajesz feedbacku ani nowych obowiązków, a słyszysz tylko „jeszcze trochę, potem będzie lepiej”, warto się zastanowić, czy ta inwestycja ma sens.
+
+Twoja kariera to maraton. Na początku najważniejsze jest tempo nauki, ale zawsze z zachowaniem szacunku do siebie.
+
 ## Rozmawiaj o wynagrodzeniu regularnie i bez strachu
 
 Warto raz w roku poruszyć temat wynagrodzenia. W różnych firmach wygląda to inaczej, ale rozmowa o pieniądzach jest normalną częścią pracy, a nie czymś niestosownym. Dopóki nie zapytasz, odpowiedź zawsze brzmi „nie”, więc samo zadanie pytania nic Cię nie kosztuje.
@@ -30,17 +45,6 @@ Jeśli czujesz się z tym dobrze, możesz nawet przygotować krótką prezentacj
 
 Przygotowanie daje pewność siebie. A pewność siebie w takich rozmowach ma ogromne znaczenie.
 
-## Zawsze pytaj, co konkretnie prowadzi do wyższego wynagrodzenia
-
-Jeśli rozmawiasz o pieniądzach i słyszysz, że na podwyżkę jest jeszcze za wcześnie, nie kończ rozmowy na tym etapie. To bardzo dobry moment, żeby zapytać wprost, co musi się wydarzyć, żeby zarabiać więcej i w jakim czasie jest to realne. Dzięki temu zamieniasz ogólną deklarację w konkretny plan.
-
-Takie pytanie pokazuje dojrzałość i chęć rozwoju. Dajesz sygnał, że nie oczekujesz podwyżki „za nic”, tylko chcesz wiedzieć, jakie cele, kompetencje albo odpowiedzialności są wymagane. Jednocześnie zyskujesz jasność, czy obietnice są realne, czy tylko odkładane w nieskończoność.
-
-> [!example] Przykład
-> Możesz zapytać: „Jakie umiejętności albo rezultaty powinny się pojawić, żeby wrócić do rozmowy o podwyżce?” albo „Czy możemy ustalić, że za trzy lub sześć miesięcy sprawdzimy, czy te warunki są spełnione?”. Jeśli dostaniesz konkretne odpowiedzi, wiesz, na czym stoisz. Jeśli odpowiedzi są mgliste, to też ważna informacja.
-
-Dobrze jest zapisać sobie te ustalenia i wrócić do nich w umówionym terminie. Pieniądze w pracy rzadko pojawiają się same z siebie. Najczęściej są efektem jasnych oczekiwań i konsekwentnego działania.
-
 ## Śledź raporty płacowe i znaj swoje miejsce na rynku
 
 Wiele portali z ogłoszeniami o pracę, ale także firmy rekrutacyjne i doradcze, regularnie publikują raporty dotyczące wynagrodzeń w konkretnych branżach i na wybranych stanowiskach. Warto do nich zaglądać. Dzięki temu wiesz, jakie widełki płacowe obowiązują na rynku i jak Twoje wynagrodzenie ma się do średnich stawek.
@@ -52,17 +56,13 @@ Nie chodzi o porównywanie się z innymi dla samego porównywania. Chodzi o świ
 
 Świadomość rynkowa daje spokój i pewność siebie. Rozmowy o pieniądzach są dużo łatwiejsze, gdy opierasz się na danych, a nie wyłącznie na poczuciu, że „należy mi się więcej”.
 
-## Na początku kariery inwestuj w doświadczenie, ale nie pozwalaj się wykorzystywać
+## Zawsze pytaj, co konkretnie prowadzi do wyższego wynagrodzenia
 
-Na starcie pracy często cenniejsze od maksymalnej stawki jest to, czego możesz się nauczyć. Dobre projekty, odpowiedzialność, kontakt z mądrzejszymi od siebie ludźmi i realne zadania rozwijają szybciej niż kilka dodatkowych procent wynagrodzenia. Pierwsze lata to w dużej mierze czas budowania fundamentów.
+Jeśli rozmawiasz o pieniądzach i słyszysz, że na podwyżkę jest jeszcze za wcześnie, nie kończ rozmowy na tym etapie. To bardzo dobry moment, żeby zapytać wprost, co musi się wydarzyć, żeby zarabiać więcej i w jakim czasie jest to realne. Dzięki temu zamieniasz ogólną deklarację w konkretny plan.
 
-Warto więc czasem wybrać miejsce, które daje większe możliwości nauki, nawet jeśli płaci trochę mniej. Kompetencje zdobyte na początku kariery procentują przez wiele lat i często pozwalają później zarabiać znacznie więcej.
-
-To jednak nie oznacza zgody na wykorzystywanie. Niskie wynagrodzenie, brak umowy, niekończące się nadgodziny, obietnice bez pokrycia czy brak jakiejkolwiek ścieżki rozwoju to nie jest „inwestycja w doświadczenie”, tylko sygnał ostrzegawczy.
+Takie pytanie pokazuje dojrzałość i chęć rozwoju. Dajesz sygnał, że nie oczekujesz podwyżki „za nic”, tylko chcesz wiedzieć, jakie cele, kompetencje albo odpowiedzialności są wymagane. Jednocześnie zyskujesz jasność, czy obietnice są realne, czy tylko odkładane w nieskończoność.
 
 > [!example] Przykład
-> Jeśli pracujesz przy ambitnym projekcie, masz mentora, uczysz się nowych narzędzi i wiesz, że po roku będziesz mieć konkretną specjalizację, to mądre budowanie kapitału zawodowego.
->
-> Jeśli natomiast przez wiele miesięcy wykonujesz najprostsze zadania, nie dostajesz feedbacku ani nowych obowiązków, a słyszysz tylko „jeszcze trochę, potem będzie lepiej”, warto się zastanowić, czy ta inwestycja ma sens.
+> Możesz zapytać: „Jakie umiejętności albo rezultaty powinny się pojawić, żeby wrócić do rozmowy o podwyżce?” albo „Czy możemy ustalić, że za trzy lub sześć miesięcy sprawdzimy, czy te warunki są spełnione?”. Jeśli dostaniesz konkretne odpowiedzi, wiesz, na czym stoisz. Jeśli odpowiedzi są mgliste, to też ważna informacja.
 
-Twoja kariera to maraton. Na początku najważniejsze jest tempo nauki, ale zawsze z zachowaniem szacunku do siebie.
+Dobrze jest zapisać sobie te ustalenia i wrócić do nich w umówionym terminie. Pieniądze w pracy rzadko pojawiają się same z siebie. Najczęściej są efektem jasnych oczekiwań i konsekwentnego działania.

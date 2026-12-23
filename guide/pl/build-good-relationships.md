@@ -26,6 +26,19 @@ Najbezpieczniej jest słuchać, zachować neutralność i nie dolewać oliwy do 
 
 Dystans do plotek nie oznacza chłodu wobec ludzi. Oznacza dojrzałość. Można okazywać życzliwość, koleżeńskość i pomagać innym, a jednocześnie nie uczestniczyć w rozmowach, które później mogą komuś zaszkodzić albo obrócić się przeciwko Tobie.
 
+## Nie zawsze Twoje rozwiązanie musi być jedynym dobrym rozwiązaniem
+
+W pracy często zdarza się, że ktoś proponuje inne podejście niż Twoje. Pierwszą reakcją może być myśl: „Mój sposób byłby lepszy”. To naturalne. Warto jednak zatrzymać się na chwilę i zadać sobie pytanie: czy to rozwiązanie jest naprawdę złe, czy po prostu inne niż moje?
+
+Nie każda różnica oznacza błąd. Czasem cudzy sposób działania jest równie dobry. Czasem nie jest idealny, ale wystarczająco dobry, żeby osiągnąć cel. A w pracy zespołowej nie zawsze chodzi o to, żeby wszystko było zrobione dokładnie po Twojemu. Ważniejsze jest to, żeby iść do przodu, budować odpowiedzialność ludzi i dawać im przestrzeń do działania.
+
+Jeśli zawsze będziesz forsować wyłącznie własne rozwiązania, inni mogą przestać wychodzić z inicjatywą. Pomyślą: „Po co mam coś proponować, skoro i tak zostanie poprawione?”. Jeśli natomiast czasem zaakceptujesz czyjś pomysł, nawet jeśli Twój sposób byłby trochę inny, możesz dodać tej osobie skrzydeł. Dajesz jej sygnał: „Ufam Ci, spróbujmy Twoim sposobem”.
+
+> [!example] Przykład
+> Ktoś w zespole proponuje inny sposób przygotowania prezentacji, prowadzenia spotkania albo rozwiązania problemu z klientem. Twoja wersja wydaje Ci się bardziej elegancka, ale jego propozycja też prowadzi do celu. W takiej sytuacji warto powiedzieć: „Dobrze, spróbujmy Twoim sposobem”. Być może efekt będzie równie dobry, a ta osoba poczuje większą odpowiedzialność i motywację.
+
+Pamiętaj, że w pojedynkę nie zbudujesz naprawdę dużych rzeczy. Do większych celów potrzebujesz ludzi, którzy chcą współpracować, brać odpowiedzialność i czuć, że ich pomysły mają znaczenie. Czasem najlepszym wyborem lidera nie jest wybranie własnej drogi, ale pozwolenie komuś innemu pójść jego własną drogą i zobaczyć, że też potrafi dowieźć cel.
+
 ## Sama dobra praca nie zawsze wystarczy, ważne jest też, żeby była widoczna
 
 Możesz świetnie wykonywać swoją pracę, ale jeśli nikt ważny tego nie widzi, Twoje zaangażowanie może długo pozostawać niezauważone. W pracy liczą się nie tylko kompetencje, ale też relacje, komunikacja i umiejętność pokazania swojej wartości w naturalny sposób.
@@ -40,16 +53,3 @@ Możesz opowiedzieć o pomyśle, zapytać o opinię, wspomnieć, czego chcesz si
 W wielu firmach awanse i ciekawe możliwości trafiają częściej do osób, które są nie tylko kompetentne, ale też obecne w świadomości odpowiednich ludzi.
 
 Jak mówi powiedzenie: „Nie wystarczy, że aktor jest dobry. Musi go jeszcze oklaskiwać odpowiednia publika.”
-
-## Nie zawsze Twoje rozwiązanie musi być jedynym dobrym rozwiązaniem
-
-W pracy często zdarza się, że ktoś proponuje inne podejście niż Twoje. Pierwszą reakcją może być myśl: „Mój sposób byłby lepszy”. To naturalne. Warto jednak zatrzymać się na chwilę i zadać sobie pytanie: czy to rozwiązanie jest naprawdę złe, czy po prostu inne niż moje?
-
-Nie każda różnica oznacza błąd. Czasem cudzy sposób działania jest równie dobry. Czasem nie jest idealny, ale wystarczająco dobry, żeby osiągnąć cel. A w pracy zespołowej nie zawsze chodzi o to, żeby wszystko było zrobione dokładnie po Twojemu. Ważniejsze jest to, żeby iść do przodu, budować odpowiedzialność ludzi i dawać im przestrzeń do działania.
-
-Jeśli zawsze będziesz forsować wyłącznie własne rozwiązania, inni mogą przestać wychodzić z inicjatywą. Pomyślą: „Po co mam coś proponować, skoro i tak zostanie poprawione?”. Jeśli natomiast czasem zaakceptujesz czyjś pomysł, nawet jeśli Twój sposób byłby trochę inny, możesz dodać tej osobie skrzydeł. Dajesz jej sygnał: „Ufam Ci, spróbujmy Twoim sposobem”.
-
-> [!example] Przykład
-> Ktoś w zespole proponuje inny sposób przygotowania prezentacji, prowadzenia spotkania albo rozwiązania problemu z klientem. Twoja wersja wydaje Ci się bardziej elegancka, ale jego propozycja też prowadzi do celu. W takiej sytuacji warto powiedzieć: „Dobrze, spróbujmy Twoim sposobem”. Być może efekt będzie równie dobry, a ta osoba poczuje większą odpowiedzialność i motywację.
-
-Pamiętaj, że w pojedynkę nie zbudujesz naprawdę dużych rzeczy. Do większych celów potrzebujesz ludzi, którzy chcą współpracować, brać odpowiedzialność i czuć, że ich pomysły mają znaczenie. Czasem najlepszym wyborem lidera nie jest wybranie własnej drogi, ale pozwolenie komuś innemu pójść jego własną drogą i zobaczyć, że też potrafi dowieźć cel.

@@ -13,24 +13,24 @@ Pełny spis z linkami do poszczególnych sekcji: [guide/pl/advice-index.md](guid
 
 ### Rozdziały
 
-1. [**Zadbaj o siebie**](guide/pl/take-care-of-yourself.md): równowaga
-   między pracą a życiem, poduszka finansowa i sposoby odkładania pieniędzy.
-2. [**Ucz się szybciej niż inni**](guide/pl/learn-faster-than-others.md):
+1. [**Ucz się szybciej niż inni**](guide/pl/learn-faster-than-others.md):
    notatki i własna baza wiedzy, uczenie się od najlepszych, feedback,
    wybór ludzi, przy których możesz rosnąć.
-3. [**Bądź osobą odpowiedzialną**](guide/pl/be-accountable.md): punktualność,
+2. [**Bądź osobą odpowiedzialną**](guide/pl/be-accountable.md): punktualność,
    przyznawanie się do błędów, wczesne sygnalizowanie trudności,
    przychodzenie z rozwiązaniami, regularne informowanie o postępach.
-4. [**Komunikuj jasno**](guide/pl/communicate-clearly.md): jednoznaczne
+3. [**Komunikuj jasno**](guide/pl/communicate-clearly.md): jednoznaczne
    komunikaty, dbanie o formę, emotki na czatach z wyczuciem.
-5. [**Buduj dobre relacje**](guide/pl/build-good-relationships.md):
+4. [**Buduj dobre relacje**](guide/pl/build-good-relationships.md):
    uprzejmość wobec wszystkich, dystans do plotek, widoczność własnej pracy,
    otwartość na cudze rozwiązania.
-6. [**Rozmawiaj o pieniądzach świadomie**](guide/pl/talk-about-money-wisely.md):
+5. [**Rozmawiaj o pieniądzach świadomie**](guide/pl/talk-about-money-wisely.md):
    regularne rozmowy o wynagrodzeniu, przygotowanie przez cały rok, pytanie
    o konkretne warunki podwyżki, raporty płacowe, doświadczenie a stawka.
-7. [**Planuj kolejne kroki kariery**](guide/pl/plan-your-next-career-steps.md):
+6. [**Planuj kolejne kroki kariery**](guide/pl/plan-your-next-career-steps.md):
    co robić w słabej firmie, śledzenie ogłoszeń własnego pracodawcy.
+7. [**Zadbaj o siebie**](guide/pl/take-care-of-yourself.md): równowaga
+   między pracą a życiem, poduszka finansowa i sposoby odkładania pieniędzy.
 
 ## Struktura repozytorium
 
@@ -67,10 +67,10 @@ w pliku [LICENSE](LICENSE).
 
 ## English
 
-A practical guide for people starting their first job: taking care of
-yourself, learning fast, being accountable, communicating clearly,
-building relationships, talking about pay and planning the next career
-steps. The Polish version in `guide/pl` is complete (7 chapters). The English version in
+A practical guide for people starting their first job: learning fast,
+being accountable, communicating clearly, building relationships,
+talking about pay, planning the next career steps and taking care of
+yourself. The Polish version in `guide/pl` is complete (7 chapters). The English version in
 `guide/en` has not been started yet.
 
 Licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).

@@ -13,18 +13,20 @@ Warto też obserwować kulturę firmy. Są miejsca elastyczne, gdzie liczy się 
 
 Punktualność nic nie kosztuje, a bardzo dużo daje.
 
-## Jeśli popełnisz błąd, przyznaj się szybko i zaproponuj rozwiązanie
+## Przy dłuższych zadaniach regularnie informuj, na jakim jesteś etapie
 
-Błędy zdarzają się każdemu. To normalna część pracy, zwłaszcza na początku. O Twoim profesjonalizmie nie świadczy to, czy ich unikniesz, ale to, jak na nie reagujesz.
+Jeśli dostaniesz większe zadanie, które potrwa kilka dni albo tygodni, nie znikaj z nim w ciszy. Nawet jeśli pracujesz sumiennie, przełożony tego nie widzi, jeśli nie dajesz żadnych sygnałów. Dla Ciebie może być oczywiste, że temat idzie do przodu, ale dla drugiej strony cisza często oznacza niepewność.
 
-Jeśli coś pójdzie nie tak, powiedz o tym możliwie szybko. Im wcześniej problem zostanie ujawniony, tym łatwiej go naprawić i tym mniejsze będą konsekwencje. Próba ukrywania, przeciągania tematu albo liczenie, że „może nikt nie zauważy”, zwykle kończy się większym stresem i poważniejszymi skutkami.
+Regularne, krótkie informacje o postępach budują zaufanie. Pokazują, że panujesz nad zadaniem, widzisz postęp, umiesz ocenić ryzyka i nie boisz się komunikować. Dzięki temu przełożony ma pewność, że sprawa jest pod kontrolą i zmierza w dobrą stronę.
 
-Bardzo ważne jest też to, by nie skupiać się na udowadnianiu, że to nie była Twoja wina. W pracy rzadko coś jest w stu procentach winą jednej osoby. Szukanie usprawiedliwień czy przerzucanie odpowiedzialności osłabia zaufanie. Dużo lepszym podejściem jest wzięcie odpowiedzialności za swoją część i zaproponowanie, co można zrobić dalej.
+Nie muszą to być długie raporty. Czasem wystarczy krótka wiadomość: co zostało zrobione, nad czym teraz pracujesz, czy widzisz jakieś ryzyka i kiedy planujesz kolejny krok.
 
 > [!example] Przykład
-> Zamiast mówić: „To nie ja, ktoś źle mi przekazał informacje”, lepiej powiedzieć: „Widzę, że w mojej części pojawił się problem. Proponuję, żebyśmy teraz zrobili X, a na przyszłość ustalili Y, żeby uniknąć podobnej sytuacji”.
+> Zamiast przez tydzień pracować w milczeniu, możesz napisać po dwóch dniach: „Mam już zebrane najważniejsze dane i przygotowany pierwszy szkic. Dzisiaj dopracowuję część dotyczącą X. Na ten moment nie widzę ryzyk, planuję podesłać wersję do sprawdzenia w czwartek”. Taka wiadomość zajmuje minutę, a bardzo uspokaja osobę, która powierzyła Ci zadanie.
 
-Taka postawa buduje wiarygodność. Ludzie szybciej wybaczają błąd niż brak odpowiedzialności.
+Jeśli pojawia się problem, też informuj wcześniej. Lepiej powiedzieć: „Widzę ryzyko opóźnienia, bo brakuje mi decyzji w sprawie X” niż czekać do dnia oddania pracy.
+
+Dobra komunikacja przy dłuższych zadaniach sprawia, że ludzie czują, że mogą na Tobie polegać. A zaufanie często buduje się właśnie przez takie małe, regularne sygnały.
 
 ## Jeśli coś Cię przerasta, powiedz o tym odpowiednio wcześnie
 
@@ -54,17 +56,15 @@ Ludzie, którzy tylko zgłaszają problemy, często są odbierani jako źródło
 
 W pracy bardzo szybko docenia się osoby, które nie tylko widzą przeszkody, ale pomagają je usuwać.
 
-## Przy dłuższych zadaniach regularnie informuj, na jakim jesteś etapie
+## Jeśli popełnisz błąd, przyznaj się szybko i zaproponuj rozwiązanie
 
-Jeśli dostaniesz większe zadanie, które potrwa kilka dni albo tygodni, nie znikaj z nim w ciszy. Nawet jeśli pracujesz sumiennie, przełożony tego nie widzi, jeśli nie dajesz żadnych sygnałów. Dla Ciebie może być oczywiste, że temat idzie do przodu, ale dla drugiej strony cisza często oznacza niepewność.
+Błędy zdarzają się każdemu. To normalna część pracy, zwłaszcza na początku. O Twoim profesjonalizmie nie świadczy to, czy ich unikniesz, ale to, jak na nie reagujesz.
 
-Regularne, krótkie informacje o postępach budują zaufanie. Pokazują, że panujesz nad zadaniem, widzisz postęp, umiesz ocenić ryzyka i nie boisz się komunikować. Dzięki temu przełożony ma pewność, że sprawa jest pod kontrolą i zmierza w dobrą stronę.
+Jeśli coś pójdzie nie tak, powiedz o tym możliwie szybko. Im wcześniej problem zostanie ujawniony, tym łatwiej go naprawić i tym mniejsze będą konsekwencje. Próba ukrywania, przeciągania tematu albo liczenie, że „może nikt nie zauważy”, zwykle kończy się większym stresem i poważniejszymi skutkami.
 
-Nie muszą to być długie raporty. Czasem wystarczy krótka wiadomość: co zostało zrobione, nad czym teraz pracujesz, czy widzisz jakieś ryzyka i kiedy planujesz kolejny krok.
+Bardzo ważne jest też to, by nie skupiać się na udowadnianiu, że to nie była Twoja wina. W pracy rzadko coś jest w stu procentach winą jednej osoby. Szukanie usprawiedliwień czy przerzucanie odpowiedzialności osłabia zaufanie. Dużo lepszym podejściem jest wzięcie odpowiedzialności za swoją część i zaproponowanie, co można zrobić dalej.
 
 > [!example] Przykład
-> Zamiast przez tydzień pracować w milczeniu, możesz napisać po dwóch dniach: „Mam już zebrane najważniejsze dane i przygotowany pierwszy szkic. Dzisiaj dopracowuję część dotyczącą X. Na ten moment nie widzę ryzyk, planuję podesłać wersję do sprawdzenia w czwartek”. Taka wiadomość zajmuje minutę, a bardzo uspokaja osobę, która powierzyła Ci zadanie.
+> Zamiast mówić: „To nie ja, ktoś źle mi przekazał informacje”, lepiej powiedzieć: „Widzę, że w mojej części pojawił się problem. Proponuję, żebyśmy teraz zrobili X, a na przyszłość ustalili Y, żeby uniknąć podobnej sytuacji”.
 
-Jeśli pojawia się problem, też informuj wcześniej. Lepiej powiedzieć: „Widzę ryzyko opóźnienia, bo brakuje mi decyzji w sprawie X” niż czekać do dnia oddania pracy.
-
-Dobra komunikacja przy dłuższych zadaniach sprawia, że ludzie czują, że mogą na Tobie polegać. A zaufanie często buduje się właśnie przez takie małe, regularne sygnały.
+Taka postawa buduje wiarygodność. Ludzie szybciej wybaczają błąd niż brak odpowiedzialności.
