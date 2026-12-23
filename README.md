@@ -18,12 +18,12 @@ Pełny spis z linkami do poszczególnych sekcji: [guide/pl/advice-index.md](guid
 2. [**Ucz się szybciej niż inni**](guide/pl/learn-faster-than-others.md):
    notatki i własna baza wiedzy, uczenie się od najlepszych, feedback,
    wybór ludzi, przy których możesz rosnąć.
+3. [**Bądź osobą odpowiedzialną**](guide/pl/be-accountable.md): punktualność,
+   przyznawanie się do błędów, wczesne sygnalizowanie trudności,
+   przychodzenie z rozwiązaniami, regularne informowanie o postępach.
 
 ### W przygotowaniu
 
-3. **Bądź osobą odpowiedzialną**: punktualność, przyznawanie się do błędów,
-   wczesne sygnalizowanie trudności, przychodzenie z rozwiązaniami,
-   regularne informowanie o postępach.
 4. **Komunikuj jasno**: jednoznaczne komunikaty, dbanie o formę,
    emotki na czatach z wyczuciem.
 5. **Buduj dobre relacje**: uprzejmość wobec wszystkich, dystans
@@ -52,8 +52,8 @@ zwykłe cytaty.
 
 ## Status
 
-- [x] Wersja polska: rozdziały 1 i 2 oraz spis treści
-- [ ] Wersja polska: rozdziały 3 do 7
+- [x] Wersja polska: rozdziały 1 do 3 oraz spis treści
+- [ ] Wersja polska: rozdziały 4 do 7
 - [ ] Wersja angielska w `guide/en`
 
 ## Licencja
@@ -74,8 +74,8 @@ w pliku [LICENSE](LICENSE).
 A practical guide for people starting their first job: taking care of
 yourself, learning fast, being accountable, communicating clearly,
 building relationships, talking about pay and planning the next career
-steps. The Polish version lives in `guide/pl` (chapters 1 and 2 are
-ready, chapters 3 to 7 are in progress). The English version in
+steps. The Polish version lives in `guide/pl` (chapters 1 to 3 are
+ready, chapters 4 to 7 are in progress). The English version in
 `guide/en` has not been started yet.
 
 Licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
