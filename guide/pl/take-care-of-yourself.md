@@ -22,7 +22,6 @@ Od początku pracy staraj się odkładać część pieniędzy. Nawet niewielkie 
 Poduszkę najlepiej liczyć w miesiącach kosztów życia, czyli w tym, ile potrzebujesz co miesiąc na mieszkanie, jedzenie, transport i rachunki. Często spotykana reguła mówi o trzech do sześciu miesięcy takich kosztów. To punkt odniesienia, a nie sztywna norma: osoba z niskimi stałymi wydatkami może potrzebować mniej, a ktoś, kto sam utrzymuje mieszkanie, raczej więcej. Dzięki takiej rezerwie, jeśli w pracy wydarzy się coś nieprzewidzianego, firma okaże się złym miejscem, skończy się umowa albo przyjdzie czas na zmianę kierunku, nie będziesz podejmować decyzji w panice.
 
 Kilka sposobów, które ułatwiają odkładanie:
-
 - **Odkładaj na początku miesiąca, nie na końcu.** Ustaw stały przelew na oszczędności w dniu wypłaty. To, co zostaje „na koniec miesiąca”, zwykle znika.
 - **Trzymaj poduszkę osobno.** Oddzielne konto oszczędnościowe sprawia, że te pieniądze nie mieszają się z bieżącymi wydatkami, a jednocześnie są dostępne, gdy będą potrzebne.
 - **Zacznij od kwoty, której nie odczujesz.** Lepiej odkładać mało, ale co miesiąc, niż dużo raz na jakiś czas. Kwotę możesz zwiększać z każdą podwyżką.
