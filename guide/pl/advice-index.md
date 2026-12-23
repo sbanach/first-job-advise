@@ -2,6 +2,7 @@
 
 1. [Ucz się szybciej niż inni](learn-faster-than-others.md)
    - [Notuj i buduj własną bazę wiedzy](learn-faster-than-others.md#notuj-i-buduj-własną-bazę-wiedzy)
+   - [Naucz się korzystać z AI, bo staje się podstawowym narzędziem pracy](learn-faster-than-others.md#naucz-się-korzystać-z-ai-bo-staje-się-podstawowym-narzędziem-pracy)
    - [Obserwuj najlepszych i ucz się od nich każdego dnia](learn-faster-than-others.md#obserwuj-najlepszych-i-ucz-się-od-nich-każdego-dnia)
    - [Proś o feedback i traktuj go jak narzędzie, nie jak atak](learn-faster-than-others.md#proś-o-feedback-i-traktuj-go-jak-narzędzie-nie-jak-atak)
    - [Wybieraj miejsca i ludzi, przy których możesz rosnąć](learn-faster-than-others.md#wybieraj-miejsca-i-ludzi-przy-których-możesz-rosnąć)

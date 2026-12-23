@@ -14,8 +14,8 @@ Pełny spis z linkami do poszczególnych sekcji: [guide/pl/advice-index.md](guid
 ### Rozdziały
 
 1. [**Ucz się szybciej niż inni**](guide/pl/learn-faster-than-others.md):
-   notatki i własna baza wiedzy, uczenie się od najlepszych, feedback,
-   wybór ludzi, przy których możesz rosnąć.
+   notatki i własna baza wiedzy, korzystanie z AI, uczenie się
+   od najlepszych, feedback, wybór ludzi, przy których możesz rosnąć.
 2. [**Bądź osobą odpowiedzialną**](guide/pl/be-accountable.md): punktualność,
    przyznawanie się do błędów, wczesne sygnalizowanie trudności,
    przychodzenie z rozwiązaniami, regularne informowanie o postępach.

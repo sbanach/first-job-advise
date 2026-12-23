@@ -15,6 +15,19 @@ Jeśli w firmie nie ma dokumentacji stanowiskowej ani spisanych procedur, możes
 
 Dobre notatki to inwestycja, która zwraca się szybciej, niż myślisz.
 
+## Naucz się korzystać z AI, bo staje się podstawowym narzędziem pracy
+
+Narzędzia oparte na sztucznej inteligencji coraz szybciej trafiają do codziennej pracy. Wiele wskazuje na to, że niedługo będą tak powszechne jak edytor tekstu czy arkusz kalkulacyjny. Umiejętność sprawnego korzystania z nich staje się kluczem do szybkiej i wydajnej pracy w niemal każdej branży. Nie możesz zostać w tyle.
+
+Na starcie kariery to Twoja szansa. Osoby, które od początku uczą się pracować z AI, często szybciej docierają do informacji, sprawniej przygotowują pierwsze wersje dokumentów i szybciej wdrażają się w nowe tematy. AI może pomóc wytłumaczyć nieznane pojęcie, streścić długi dokument, uporządkować notatki albo zaproponować strukturę maila czy prezentacji.
+
+Traktuj jednak AI jak narzędzie, a nie wyrocznię. AI potrafi się mylić i podawać nieprawdziwe informacje w bardzo przekonujący sposób. Za efekt pracy odpowiadasz Ty, więc sprawdzaj wyniki, zanim przekażesz je dalej. Zanim zaczniesz, dowiedz się też, jakie zasady obowiązują w Twojej firmie: z jakich narzędzi wolno korzystać i jakich informacji nie wolno w nich wpisywać, na przykład danych klientów czy poufnych dokumentów.
+
+> [!example] Przykład
+> Dostajesz do przeczytania obszerną dokumentację nowego projektu. Zamiast spędzić nad nią cały dzień bez planu, prosisz firmowe narzędzie AI o streszczenie i listę najważniejszych pojęć. Potem samodzielnie czytasz kluczowe fragmenty i sprawdzasz, czy streszczenie się zgadza. Na spotkanie przychodzisz z konkretnymi pytaniami, a nie z ogólnym „jeszcze się wdrażam”.
+
+Ucz się korzystania z AI tak jak każdego innego narzędzia: regularnie, na prawdziwych zadaniach i z głową.
+
 ## Obserwuj najlepszych i ucz się od nich każdego dnia
 
 Nie zawsze trafisz do miejsca, w którym ktoś będzie Cię prowadził krok po kroku. Czasem nie będzie formalnego mentora, planu wdrożenia ani regularnych szkoleń. To jednak nie oznacza, że nie możesz rozwijać się bardzo szybko.
