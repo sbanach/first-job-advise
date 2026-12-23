@@ -11,7 +11,7 @@ Doświadczenia i porady są moje, do redakcji i utrzymania spójności tekstu wy
 
 Pełny spis z linkami do poszczególnych sekcji: [guide/pl/advice-index.md](guide/pl/advice-index.md).
 
-### Gotowe rozdziały
+### Rozdziały
 
 1. [**Zadbaj o siebie**](guide/pl/take-care-of-yourself.md): równowaga
    między pracą a życiem, poduszka finansowa i sposoby odkładania pieniędzy.
@@ -21,25 +21,22 @@ Pełny spis z linkami do poszczególnych sekcji: [guide/pl/advice-index.md](guid
 3. [**Bądź osobą odpowiedzialną**](guide/pl/be-accountable.md): punktualność,
    przyznawanie się do błędów, wczesne sygnalizowanie trudności,
    przychodzenie z rozwiązaniami, regularne informowanie o postępach.
-
-### W przygotowaniu
-
-4. **Komunikuj jasno**: jednoznaczne komunikaty, dbanie o formę,
-   emotki na czatach z wyczuciem.
-5. **Buduj dobre relacje**: uprzejmość wobec wszystkich, dystans
-   do plotek, widoczność własnej pracy, otwartość na cudze rozwiązania.
-6. **Rozmawiaj o pieniądzach świadomie**: regularne rozmowy o wynagrodzeniu,
-   przygotowanie przez cały rok, pytanie o konkretne warunki podwyżki,
-   raporty płacowe, doświadczenie a stawka.
-7. **Planuj kolejne kroki kariery**: co robić w słabej firmie, śledzenie
-   ogłoszeń własnego pracodawcy, świadomość, że firma to biznes i nikt
-   nie jest niezastąpiony.
+4. [**Komunikuj jasno**](guide/pl/communicate-clearly.md): jednoznaczne
+   komunikaty, dbanie o formę, emotki na czatach z wyczuciem.
+5. [**Buduj dobre relacje**](guide/pl/build-good-relationships.md):
+   uprzejmość wobec wszystkich, dystans do plotek, widoczność własnej pracy,
+   otwartość na cudze rozwiązania.
+6. [**Rozmawiaj o pieniądzach świadomie**](guide/pl/talk-about-money-wisely.md):
+   regularne rozmowy o wynagrodzeniu, przygotowanie przez cały rok, pytanie
+   o konkretne warunki podwyżki, raporty płacowe, doświadczenie a stawka.
+7. [**Planuj kolejne kroki kariery**](guide/pl/plan-your-next-career-steps.md):
+   co robić w słabej firmie, śledzenie ogłoszeń własnego pracodawcy.
 
 ## Struktura repozytorium
 
 | Katalog | Zawartość |
 |---|---|
-| `guide/pl/` | Wersja polska: spis treści (`advice-index.md`) i gotowe rozdziały. |
+| `guide/pl/` | Wersja polska: spis treści (`advice-index.md`) i 7 rozdziałów. |
 | `guide/en/` | Wersja angielska (jeszcze pusta). |
 
 Pliki są w formacie Markdown. Linki między nimi to standardowe linki
@@ -52,8 +49,7 @@ zwykłe cytaty.
 
 ## Status
 
-- [x] Wersja polska: rozdziały 1 do 3 oraz spis treści
-- [ ] Wersja polska: rozdziały 4 do 7
+- [x] Wersja polska: wszystkie 7 rozdziałów oraz spis treści
 - [ ] Wersja angielska w `guide/en`
 
 ## Licencja
@@ -74,8 +70,7 @@ w pliku [LICENSE](LICENSE).
 A practical guide for people starting their first job: taking care of
 yourself, learning fast, being accountable, communicating clearly,
 building relationships, talking about pay and planning the next career
-steps. The Polish version lives in `guide/pl` (chapters 1 to 3 are
-ready, chapters 4 to 7 are in progress). The English version in
+steps. The Polish version in `guide/pl` is complete (7 chapters). The English version in
 `guide/en` has not been started yet.
 
 Licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
