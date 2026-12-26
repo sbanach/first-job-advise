@@ -10,6 +10,7 @@ Doświadczenia i porady są moje, do redakcji i utrzymania spójności tekstu wy
 ## Spis treści
 
 Pełny spis z linkami do poszczególnych sekcji: [guide/pl/advice-index.md](guide/pl/advice-index.md).
+Wersja angielska: [guide/en/advice-index.md](guide/en/advice-index.md).
 
 ### Rozdziały
 
@@ -37,20 +38,21 @@ Pełny spis z linkami do poszczególnych sekcji: [guide/pl/advice-index.md](guid
 | Katalog | Zawartość |
 |---|---|
 | `guide/pl/` | Wersja polska: spis treści (`advice-index.md`) i 7 rozdziałów. |
-| `guide/en/` | Wersja angielska (jeszcze pusta). |
+| `guide/en/` | Wersja angielska: spis treści (`advice-index.md`) i 7 rozdziałów. |
 
 Pliki są w formacie Markdown. Linki między nimi to standardowe linki
 Markdown z kotwicami w stylu GitHuba, więc działają przy czytaniu
 na GitHubie.
 
-Przykłady są oznaczone ramkami Obsidiana (`> [!example] Przykład`).
+Przykłady są oznaczone ramkami Obsidiana (`> [!example] Przykład`,
+w wersji angielskiej `> [!example] Example`).
 W Obsidianie wyświetlają się jako wyróżnione bloki, na GitHubie jako
 zwykłe cytaty.
 
 ## Status
 
 - [x] Wersja polska: wszystkie 7 rozdziałów oraz spis treści
-- [ ] Wersja angielska w `guide/en`
+- [x] Wersja angielska: wszystkie 7 rozdziałów oraz spis treści
 
 ## Licencja
 
@@ -70,8 +72,10 @@ w pliku [LICENSE](LICENSE).
 A practical guide for people starting their first job: learning fast,
 being accountable, communicating clearly, building relationships,
 talking about pay, planning the next career steps and taking care of
-yourself. The Polish version in `guide/pl` is complete (7 chapters). The English version in
-`guide/en` has not been started yet.
+yourself. Both the English version in `guide/en` and the Polish version
+in `guide/pl` are complete (7 chapters each).
+
+Start here: [table of contents](guide/en/advice-index.md).
 
 Licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 See [LICENSE](LICENSE).
