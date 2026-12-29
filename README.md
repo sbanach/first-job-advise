@@ -5,7 +5,7 @@ Zbiór rad o tym, jak się wdrożyć, budować zaufanie i relacje, rozmawiać
 o pieniądzach i świadomie planować dalsze kroki. Każda rada ma krótkie
 uzasadnienie i przykład z codziennej pracy.
 
-Doświadczenia i porady są moje, do redakcji i utrzymania spójności tekstu wykorzystałem Claude Opus 5.5.
+Porady powstały na podstawie moich doświadczeń zawodowych, zarówno z perspektywy pracownika, jak i przełożonego. To moje obserwacje, przemyślenia, wyciągnięte wnioski oraz lekcje wyniesione z własnych błędów. Do redakcji i utrzymania spójności tekstu wykorzystałem Claude Opus 5.5.
 
 ## Spis treści
 
@@ -40,6 +40,7 @@ Wersja angielska: [guide/en/advice-index.md](guide/en/advice-index.md).
 |---|---|
 | `guide/pl/` | Wersja polska: spis treści (`advice-index.md`) i 7 rozdziałów. |
 | `guide/en/` | Wersja angielska: spis treści (`advice-index.md`) i 7 rozdziałów. |
+| `notes/` | [Surowe notatki autora](notes/advice-raw-notes.md), punkt wyjścia poradnika (tylko po polsku). |
 
 Pliki są w formacie Markdown. Linki między nimi to standardowe linki
 Markdown z kotwicami w stylu GitHuba, więc działają przy czytaniu
