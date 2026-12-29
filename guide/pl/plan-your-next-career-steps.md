@@ -25,3 +25,21 @@ Bywają sytuacje, w których firma jest słaba organizacyjnie, atmosfera trudna,
 > Jeśli wiesz, że pracujesz w chaosie, ale pracujesz z technologiami, projektami albo odpowiedzialnością, do których teraz nigdzie indziej nie masz dostępu, możesz powiedzieć sobie: „Zostaję tu do momentu, aż nauczę się X i Y”. Kiedy cel zostanie osiągnięty, zmień pracę bez poczucia winy i bez żalu.
 
 Najgorsze, co można zrobić, to tkwić latami w złym miejscu bez planu. Świadome „zło konieczne” jest strategią. Trwanie bez celu jest stratą czasu.
+
+## Pamiętaj, że firma to biznes i nie ma w niej osób niezastąpionych
+
+Możesz lubić swój zespół, świetnie dogadywać się z przełożonym i znać prezesa od lat. To cenne, ale nie daje gwarancji zatrudnienia. Jeśli firma uzna, że Twoja rola nie jest już potrzebna albo że nie spełniasz oczekiwań, może się z Tobą rozstać, nawet jeśli prywatnie wszyscy Cię lubią.
+
+Najłatwiej zapomnieć o tym po kilku latach w jednym miejscu. Pojawia się myśl: „Pracuję tu tak długo, że na pewno nikt mnie nie zwolni”. To pułapka, bo staż pokazuje, ile już za Tobą, a firma patrzy też na to, co wnosisz dzisiaj. Dlatego co jakiś czas zadaj sobie kilka pytań:
+- Co w ostatnich miesiącach dzięki mojej pracy działa lepiej?
+- Czego nowego się uczę?
+- Czy wiem, czego firma teraz ode mnie oczekuje?
+
+> [!example] Przykład
+> Po pięciu latach w firmie znasz wszystkie procesy i ludzi. Firma wprowadza nowy system, a Ty mówisz: „Po staremu też działa” i zostawiasz naukę innym. Po roku większość pracy odbywa się w nowym systemie, a Twoja wiedza o starym jest coraz mniej potrzebna.
+>
+> W tej samej sytuacji możesz zgłosić się do testów, poznać system wcześniej i pomagać innym we wdrożeniu. Twoje doświadczenie nadal pracuje wtedy na Twoją korzyść.
+
+Czasem jednak zwolnienie przychodzi mimo dobrej pracy, bo firma tnie koszty albo zmienia kierunek. To trudny moment, ale nie koniec świata i nie ocena Twojej wartości. Umiejętności, doświadczenie i kontakty zostają z Tobą. Wyciągnij wnioski i idź dalej.
+
+Lojalność i dobre relacje są ważne, ale najlepszym zabezpieczeniem są aktualne umiejętności, które przydadzą się w tej lub w następnej firmie.

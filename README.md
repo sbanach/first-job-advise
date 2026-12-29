@@ -29,7 +29,8 @@ Wersja angielska: [guide/en/advice-index.md](guide/en/advice-index.md).
    regularne rozmowy o wynagrodzeniu, przygotowanie przez cały rok, pytanie
    o konkretne warunki podwyżki, raporty płacowe, doświadczenie a stawka.
 6. [**Planuj kolejne kroki kariery**](guide/pl/plan-your-next-career-steps.md):
-   co robić w słabej firmie, śledzenie ogłoszeń własnego pracodawcy.
+   co robić w słabej firmie, śledzenie ogłoszeń własnego pracodawcy,
+   dbanie o to, co wnosisz, bo firma to biznes.
 7. [**Zadbaj o siebie**](guide/pl/take-care-of-yourself.md): równowaga
    między pracą a życiem, poduszka finansowa i sposoby odkładania pieniędzy.
 

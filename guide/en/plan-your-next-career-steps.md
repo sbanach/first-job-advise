@@ -25,3 +25,21 @@ There are situations where the company is poorly organized and the atmosphere is
 > If you know that you work in chaos, but you are working with technologies, projects or responsibilities you can't currently get access to anywhere else, you can tell yourself: "I'm staying here until I learn X and Y". Once you reach the goal, change jobs without guilt and without regret.
 
 The worst thing you can do is stay stuck in a bad place for years without a plan. A conscious "necessary evil" is a strategy. Staying on without a goal is a waste of time.
+
+## Remember that a company is a business and no one is irreplaceable
+
+You may like your team, get on brilliantly with your manager and have known the CEO for years. That's valuable, but it doesn't guarantee your job. If the company decides that your role is no longer needed or that you aren't meeting expectations, it may part ways with you, even if everyone likes you personally.
+
+This is easiest to forget after a few years in one place. A thought appears: "I've worked here so long that nobody is going to let me go". It's a trap, because your years of service show how much is already behind you, while the company also looks at what you contribute today. That's why it's worth asking yourself a few questions from time to time:
+- What works better thanks to my work in recent months?
+- What new things am I learning?
+- Do I know what the company expects from me now?
+
+> [!example] Example
+> After five years at the company you know all the processes and people. The company introduces a new system, and you say: "The old way works too" and leave the learning to others. A year later most of the work happens in the new system, and your knowledge of the old one is needed less and less.
+>
+> In the same situation you can volunteer for testing, get to know the system early and help others with the rollout. Your experience then keeps working in your favor.
+
+Sometimes, however, people are let go despite doing good work, because the company is cutting costs or changing direction. It's a difficult moment, but it's not the end of the world and not a verdict on your worth. Your skills, experience and contacts stay with you. Draw your conclusions and move on.
+
+Loyalty and good relationships matter, but your best protection is up-to-date skills that will be useful in this company or the next one.

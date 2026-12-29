@@ -30,6 +30,7 @@
 6. [Plan your next career steps](plan-your-next-career-steps.md)
    - [Keep an eye on your company on job portals](plan-your-next-career-steps.md#keep-an-eye-on-your-company-on-job-portals)
    - [Not every company is good, and that's not your fault](plan-your-next-career-steps.md#not-every-company-is-good-and-thats-not-your-fault)
+   - [Remember that a company is a business and no one is irreplaceable](plan-your-next-career-steps.md#remember-that-a-company-is-a-business-and-no-one-is-irreplaceable)
 7. [Take care of yourself](take-care-of-yourself.md)
    - [Build a financial cushion, because it gives you peace of mind and independence](take-care-of-yourself.md#build-a-financial-cushion-because-it-gives-you-peace-of-mind-and-independence)
    - [Work is an important part of life, but never your whole life](take-care-of-yourself.md#work-is-an-important-part-of-life-but-never-your-whole-life)

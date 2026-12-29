@@ -30,6 +30,7 @@
 6. [Planuj kolejne kroki kariery](plan-your-next-career-steps.md)
    - [Obserwuj swoją firmę na portalach z ogłoszeniami o pracę](plan-your-next-career-steps.md#obserwuj-swoją-firmę-na-portalach-z-ogłoszeniami-o-pracę)
    - [Nie każda firma jest dobra i to nie jest Twoja wina](plan-your-next-career-steps.md#nie-każda-firma-jest-dobra-i-to-nie-jest-twoja-wina)
+   - [Pamiętaj, że firma to biznes i nie ma w niej osób niezastąpionych](plan-your-next-career-steps.md#pamiętaj-że-firma-to-biznes-i-nie-ma-w-niej-osób-niezastąpionych)
 7. [Zadbaj o siebie](take-care-of-yourself.md)
    - [Dbaj o poduszkę finansową, bo daje Ci spokój i niezależność](take-care-of-yourself.md#dbaj-o-poduszkę-finansową-bo-daje-ci-spokój-i-niezależność)
    - [Praca to ważna część życia, ale nigdy całe życie](take-care-of-yourself.md#praca-to-ważna-część-życia-ale-nigdy-całe-życie)
